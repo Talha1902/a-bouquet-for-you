@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A bouquet for you</title>
+<meta name="description" content="Tap the butterfly and watch.">
+<meta property="og:title" content="A bouquet for you">
+<meta property="og:description" content="Tap the butterfly and watch.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c0706">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 16C10 2 0 4 3 13c1 4 6 5 13 4-6 2-8 11-3 11 3 0 3-6 3-11 0 5 0 11 3 11 5 0 3-9-3-11 7 1 12 0 13-4 3-9-7-11-13 3z' fill='%23ffb52e'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"La Belle Aurore";src:url(data:font/woff2;base64,/*FONT*/) format("woff2")}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#0c0706;color:#ffe9c9}
+body{font-family:"La Belle Aurore","Segoe Script","Bradley Hand",cursive}
+#glow{position:fixed;inset:0;opacity:.35;transition:opacity 5s;background:radial-gradient(ellipse 70% 55% at 50% 42%,#5a2c1c,transparent 72%),radial-gradient(ellipse 65% 50% at 50% 42%,#46211a,transparent 75%)}
+.lit #glow{opacity:.95}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+button{background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+#open{position:fixed;inset:0;width:100%;height:100%}
+#open span{position:absolute;left:0;right:0;top:69%;font-size:30px;animation:b 2.6s ease-in-out infinite}
+#open:focus-visible{outline:2px solid #ffe9c9;outline-offset:-10px}
+@keyframes b{50%{opacity:.5}}
+#again{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;padding:8px 18px;font-size:22px;color:#dcb48f;opacity:0;visibility:hidden;transition:opacity 1.5s,visibility 1.5s}
+.done #again{opacity:1;visibility:visible}
+#again:hover,#again:focus-visible{color:#ffe9c9;text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){#open span{animation:none}}
+</style>
+</head>
+<body>
+<div id="glow"></div>
+<canvas id="c" role="img" aria-label="A golden butterfly builds a bouquet of roses and lilies wrapped in ivory paper"></canvas>
+<button id="again">See it again</button>
+<button id="open"><span>Tap the butterfly</span></button>
+<script type="module">/*JS*/</script>
+</body>
+</html>
